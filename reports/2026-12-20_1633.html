@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>台美 ETF／機器人／散熱龍頭 跨市場情報簡報 (2026-12-20 16:33)</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root { --bg: #f1f5f9; --card: #ffffff; --ink: #0f172a; --sub: #475569; --border: #e2e8f0; --accent: #2563eb; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", sans-serif; background: var(--bg); color: var(--ink); margin: 0; padding: 24px 16px 48px; line-height: 1.65; overflow-wrap: break-word; word-break: break-word; }
+    .container { max-width: 1060px; margin: 0 auto; }
+    header { margin-bottom: 20px; border-bottom: 2px solid #cbd5e1; padding-bottom: 12px; }
+    header h1 { margin: 0 0 6px; font-size: 1.7rem; line-height: 1.3; }
+    .meta { color: var(--sub); font-size: 0.86rem; line-height: 1.5; }
+    .stats { margin-top: 8px; font-size: 0.76rem; color: #64748b; background: #e2e8f0; padding: 6px 10px; border-radius: 6px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .hero-subgrid { margin-top: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .sector-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .etf-hero { background: var(--card); border: 2px solid #3b82f6; border-radius: 14px; padding: 20px 22px; margin-bottom: 20px; box-shadow: 0 4px 14px rgba(59, 130, 246, 0.1); }
+    .etf-hero h2 { margin: 0 0 14px; font-size: 1.26rem; color: #1d4ed8; }
+    .etf-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 15px 16px; }
+    .box-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px dashed #cbd5e1; }
+    .box-head h3 { margin: 0; font-size: 1.02rem; }
+    .etf-box ul { margin: 0; padding-left: 18px; font-size: 0.91rem; color: #334155; }
+    .etf-box li { margin-bottom: 7px; }
+    .rebalance-panel { background: #fffbeb; border: 2px solid #d97706; border-radius: 14px; padding: 18px 20px; margin-bottom: 20px; box-shadow: 0 4px 14px rgba(217, 119, 6, 0.12); }
+    .rebalance-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+    .rebalance-head h2 { margin: 0; font-size: 1.2rem; color: #92400e; }
+    .rebal-note { margin: 0 0 12px; font-size: 0.85rem; color: #78350f; }
+    .rebal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; }
+    .rebal-card { background: #ffffff; border: 1px solid #fcd34d; border-radius: 10px; padding: 13px 15px; font-size: 0.88rem; }
+    .rebal-title { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px dashed #fde68a; }
+    .rebal-title h3 { margin: 0; font-size: 1rem; color: #78350f; }
+    .rebal-chips { display: grid; gap: 4px; margin-bottom: 8px; font-size: 0.86rem; color: #334155; }
+    .chip-label-add { color: #b91c1c; }
+    .chip-label-del { color: #15803d; }
+    .rebal-holdings { margin: 0 0 6px; padding: 7px 9px; background: #fef3c7; border-radius: 6px; font-size: 0.83rem; color: #451a03; line-height: 1.5; }
+    .rebal-impact { margin: 0; font-size: 0.84rem; color: #475569; }
+    .leaders-section { background: var(--card); border: 1px solid #cbd5e1; border-top: 4px solid #6366f1; border-radius: 14px; padding: 18px 20px; margin-bottom: 20px; }
+    .leaders-section.cooling-theme { border-top-color: #0284c7; }
+    .leaders-section h2 { margin: 0 0 14px; font-size: 1.22rem; color: #0f172a; }
+    .group-heading { margin: 0 0 10px; font-size: 1rem; color: #334155; padding-bottom: 6px; border-bottom: 2px solid #e2e8f0; }
+    .leader-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
+    .leader-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; font-size: 0.96rem; }
+    .leader-role { font-size: 0.78rem; color: #64748b; margin-bottom: 6px; font-weight: 600; }
+    .leader-body { margin: 0 0 5px; font-size: 0.87rem; color: #334155; line-height: 1.55; }
+    .leader-risk { margin: 0; font-size: 0.82rem; color: #475569; background: #eef2ff; padding: 5px 8px; border-radius: 6px; }
+    .cooling-theme .leader-risk { background: #e0f2fe; }
+    .compare-panel { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #f8fafc; border-radius: 14px; padding: 20px 22px; margin-bottom: 20px; }
+    .compare-panel h2 { margin: 0 0 14px; font-size: 1.2rem; color: #38bdf8; }
+    .dark-box { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 10px; padding: 14px 15px; font-size: 0.91rem; }
+    .dark-box h3 { margin: 0 0 6px; font-size: 1rem; color: #e2e8f0; }
+    .dark-box p { margin: 0; color: #cbd5e1; }
+    .synthesis-box { margin-top: 14px; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 10px; padding: 12px 16px; font-size: 0.91rem; }
+    .synthesis-box ul { margin: 0; padding-left: 18px; }
+    .sector-brief { margin-bottom: 22px; }
+    .sector-brief h2 { margin: 0 0 12px; font-size: 1.12rem; color: #334155; }
+    .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-size: 0.88rem; }
+    .mini-card h4 { margin: 0 0 6px; font-size: 0.95rem; color: #0f172a; }
+    .mini-card p { margin: 0; color: var(--sub); }
+    .section-title { font-size: 1.2rem; margin: 20px 0 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin-bottom: 14px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04); }
+    .card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+    .badge-region { font-size: 0.75rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; }
+    .badge-intl { background: #fef3c7; color: #b45309; }
+    .badge-tw { background: #dbeafe; color: #1d4ed8; }
+    .tag { background: #f1f5f9; color: #475569; font-size: 0.76rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.06rem; line-height: 1.4; }
+    .fact { margin: 0 0 6px; color: #334155; font-size: 0.91rem; }
+    .etf-link { margin: 0 0 10px; color: #1e40af; background: #eff6ff; padding: 7px 10px; border-radius: 6px; font-size: 0.88rem; }
+    .badge { font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; white-space: nowrap; }
+    .badge-bull { background: #fee2e2; color: #b91c1c; }
+    .badge-bear { background: #dcfce7; color: #15803d; }
+    .badge-neutral { background: #e2e8f0; color: #475569; }
+    .badge-rebal { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+    .read-more { display: inline-block; color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.9rem; padding: 4px 0; }
+    .read-more:hover { text-decoration: underline; }
+    .market-overview { background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%); border: 2px solid #0f172a; border-radius: 14px; padding: 20px 22px; margin-top: 24px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08); }
+    .market-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid #cbd5e1; }
+    .market-head h2 { margin: 0; font-size: 1.22rem; color: #0f172a; }
+    .market-lead { margin: 0 0 14px; font-size: 0.94rem; color: #1e293b; }
+    .market-col { background: #f1f5f9; border-radius: 10px; padding: 13px 15px; border-top: 3px solid #64748b; }
+    .col-bull { border-top-color: #dc2626; }
+    .col-bear { border-top-color: #16a34a; }
+    .col-watch { border-top-color: #2563eb; }
+    .market-col h3 { margin: 0 0 8px; font-size: 0.96rem; color: #0f172a; }
+    .market-col ul { margin: 0; padding-left: 18px; font-size: 0.89rem; color: #334155; }
+    .market-col li { margin-bottom: 6px; }
+    .disclaimer { margin: 14px 0 0; padding-top: 10px; border-top: 1px dashed #cbd5e1; font-size: 0.78rem; color: #64748b; }
+    @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } .grid-3 { grid-template-columns: 1fr; } .sector-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { body { padding: 14px 10px 36px; } header h1 { font-size: 1.34rem; } .etf-hero, .rebalance-panel, .leaders-section, .compare-panel, .market-overview { padding: 14px 13px; border-radius: 12px; } .card { padding: 14px; } .sector-grid { gap: 8px; } .mini-card { padding: 10px 11px; font-size: 0.84rem; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>台美 ETF／機器人／散熱龍頭 跨市場情報簡報</h1>
+      <div class="meta">生成時間：2026-12-20 16:33 ｜ 國際與台灣資訊交叉彙整（紅標偏多、綠標偏空），內容僅供研究參考，非投資建議</div>
+      <div class="stats">本次採集統計：WSJ 市場:30 ｜ WSJ 總經:30 ｜ WSJ 商業:27 ｜ WSJ 科技:26 ｜ WSJ 國際:29 ｜ WSJ 中文網:29 ｜ Reuters 路透:30 ｜ Yahoo奇摩-台股盤勢:30 ｜ Yahoo奇摩-國際財經:25 ｜ ETF專題-台灣:30 ｜ ETF換股專題-全市場:27 ｜ ETF換股專題-高股息市值:10 ｜ ETF換股專題-主題其他:29 ｜ ETF專題-美國:30 ｜ 機器人龍頭-傳動視覺:30 ｜ 機器人龍頭-整機零組件:26 ｜ US Robotics Leaders:30 ｜ 散熱龍頭-三雄:30 ｜ 散熱龍頭-電源零件:28 ｜ US Cooling Leaders:30 ｜ 中央社產經RSS:19 ｜ 工商時報(Google新聞):30 ｜ Yahoo Finance(SPY):8 ｜ Yahoo Finance(VOO):7 ｜ Yahoo Finance(QQQ):7 ｜ Yahoo Finance(VTI):8 ｜ Yahoo Finance(SOXX):7 ｜ Yahoo Finance(SMH):8 ｜ Yahoo Finance(SCHD):7 ｜ Yahoo Finance(TLT):8 ｜ Yahoo Finance(TSM):8 ｜ Yahoo Finance(NVDA):8 ｜ Yahoo Finance(BOTZ):8 ｜ Yahoo Finance(VRT):8 ｜ Yahoo Finance(TSLA):6 ｜ Yahoo Finance(ISRG):6 ｜ Yahoo Finance(SYM):6 ｜ Yahoo Finance(TER):6 ｜ Yahoo Finance(ROK):6 ｜ Yahoo Finance(PATH):6 ｜ Yahoo Finance(ETN):5 ｜ Yahoo Finance(NVT):6 ｜ Yahoo Finance(MOD):6 ｜ Yahoo Finance(TT):6 ｜ Yahoo Finance(JCI):6 ｜ Yahoo Finance(SMCI):6 ｜ 臺灣指數公司:7 ｜ 中央社財經(全文):10 ｜ 經濟日報(全文):10 ｜ 工商時報(全文):10 ｜ 鉅亨網(全文):10 ｜ MoneyDJ理財網(全文):10</div>
+    </header>
+    <main>
+      <section class="etf-hero">
+  <h2>📊 今日主軸風向總覽（台美 ETF／機器人股／散熱股）</h2>
+  <div class="grid-2">
+    <div class="etf-box">
+      <div class="box-head">
+        <h3>🇹🇼 臺灣 ETF 影響與觀察重點</h3>
+        <span class="badge badge-neutral">震盪分歧</span>
+      </div>
+      <ul>
+        <li><strong>市值型（如 0050、006208、00922）：</strong>富邦台50（006208）拍板通過「1拆6」分割案，每張價格預計由約20.2萬元降至3.37萬元，大幅降低小資族投資門檻；而富時台灣指數定期審核生效，牽動台塑納入0050與各檔ETF持股換血。</li>
+        <li><strong>高股息型（如 0056、00878、00919、00713 等）：</strong>年底大規模換股潮正式引爆，00919與00713等迎來顯著調整，成分股在AI、記憶體與金融股之間快速洗牌，牽動百萬受益人短線籌碼波動。</li>
+        <li><strong>科技/海外/債券型：</strong>受美國商務部將10家台企列入出口管制實體清單影響，部分AI與科技供應鏈ETF短線面臨情緒面壓抑與審查壓力。</li>
+      </ul>
+    </div>
+    <div class="etf-box">
+      <div class="box-head">
+        <h3>🇺🇸 美國 ETF 影響與觀察重點</h3>
+        <span class="badge badge-neutral">偏多</span>
+      </div>
+      <ul>
+        <li><strong>大盤核心型（VOO、SPY、VTI、QQQ）：</strong>受AI投資疑慮緩解及科技巨頭消息激勵，美股主要指數連續走揚，標普500與那斯達克指數展現強勁反彈動能。</li>
+        <li><strong>產業主題型（SOXX、SMH、BOTZ）：</strong>受惠機器人單元首度獲利、實體AI浪潮與資料中心液冷需求擴張，主題型ETF迎來基本面與題材雙引擎支撐。</li>
+        <li><strong>防禦/債券型（SCHD、TLT、SGOV）：</strong>面對聯準會鷹派訊號與通膨指標公布前夕，資金在風險偏好擺盪中持續尋求現金流與防禦配置。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="grid-2 hero-subgrid">
+    <div class="etf-box">
+      <div class="box-head">
+        <h3>🤖 機器人股 整體風向摘要</h3>
+        <span class="badge badge-neutral">偏多</span>
+      </div>
+      <ul>
+        <li><strong>台美總結：</strong>特斯拉人形機器人商業化在即，美國 Teradyne 機器人部門首度實現獲利，帶動台股上銀、所羅門、盟立等供應鏈掀起強勢漲停與商轉行情。</li>
+        <li><strong>核心風險：</strong>部分個股短線漲幅過大，市場開始擔憂明後年全面普及速度與本益比偏高之籌碼面回檔壓力。</li>
+      </ul>
+    </div>
+    <div class="etf-box">
+      <div class="box-head">
+        <h3>❄️ 散熱／液冷股 整體風向摘要</h3>
+        <span class="badge badge-neutral">偏多</span>
+      </div>
+      <ul>
+        <li><strong>台美總結：</strong>受惠AI伺服器與資料中心液冷滲透率飆升，奇鋐、雙鴻、健策營收亮眼且持續擴產（如雙鴻泰國廠、奇鋐越南購地），美國 Vertiv、nVent、Modine 持續受惠大型AI資料中心拉貨。</li>
+        <li><strong>核心風險：</strong>擴產初期的折舊壓力、海外廠房建置成本以及短期庫存水位調整帶來的震盪。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="rebalance-panel">
+  <div class="rebalance-head">
+    <h2>🔄 ETF 成分股調整與目前主要成分股</h2>
+    <span class="badge badge-rebal">成分股異動追蹤</span>
+  </div>
+  <p class="rebal-note">以下依據本次新聞與公告整理換股名單；「目前主要成分股」採即時抓取之公開持股明細（標示資料日期）。</p>
+  <div class="rebal-grid">
+    <div class="rebal-card">
+      <div class="rebal-title">
+        <h3>群益台灣精選高息 (00919)</h3>
+        <span class="tag">12月定期審核生效</span>
+      </div>
+      <div class="rebal-chips">
+        <div><strong class="chip-label-add">納入／新增：</strong>技嘉、威剛、大聯大等 8 檔</div>
+        <div><strong class="chip-label-del">剔除／刪除：</strong>中信金、瑞昱、長榮航、鈊象等 8 檔</div>
+      </div>
+      <p class="rebal-holdings"><strong>目前主要成分股（2026/12/18 玩股網）：</strong>富邦金 14.63%、國泰金 12.93%、廣達 2382 10.95%、台新新光金 2887 8.02%、華碩 2357 6.08%、中信金 6.03%、長榮 2603 5.99%、凱基金 5.28%</p>
+      <p class="rebal-impact"><strong>資金影響：</strong>8進8出的大幅調整引動被動資金挪移，短線對新納入之記憶體與AI概念股形成推升動能，被剔除個股則面臨調節壓力。</p>
+    </div>
+    <div class="rebal-card">
+      <div class="rebal-title">
+        <h3>元大台灣高息低波 (00713)</h3>
+        <span class="tag">12月定期審核生效</span>
+      </div>
+      <div class="rebal-chips">
+        <div><strong class="chip-label-add">納入／新增：</strong>緯創、緯穎等 15 檔</div>
+        <div><strong class="chip-label-del">剔除／刪除：</strong>3檔金控等 15 檔</div>
+      </div>
+      <p class="rebal-holdings"><strong>目前主要成分股（2026/12/18 玩股網）：</strong>台灣大 3045 9.09%、統一 1216 8.13%、第一金 2892 5.93%、統一超 2912 5.84%、玉山金 2884 4.84%、遠傳 4904 4.58%、華南金 2880 3.6%、廣達 2382 2.07%</p>
+      <p class="rebal-impact"><strong>資金影響：</strong>15進15出的大幅換血凸顯其低波動與防禦兼顧的動態調整策略，將引導資金轉向高殖利率及具實質獲利支撐的權值與AI標的。</p>
+    </div>
+    <div class="rebal-card">
+      <div class="rebal-title">
+        <h3>元大高股息 (0056)</h3>
+        <span class="tag">12月定期審核生效</span>
+      </div>
+      <div class="rebal-chips">
+        <div><strong class="chip-label-add">納入／新增：</strong>緯穎、聯茂、神達、台塑化、祥碩</div>
+        <div><strong class="chip-label-del">剔除／刪除：</strong>金融股等 5 檔，告別聯發科</div>
+      </div>
+      <p class="rebal-holdings"><strong>目前主要成分股（2026/12/18 玩股網）：</strong>南亞 1303 7.18%、廣達 2382 4.14%、華碩 2357 4.07%、永豐金 2890 3.83%、長榮 2603 3.8%、緯創 3231 3.6%、南亞科 2408 3.47%、中信金 3.47%</p>
+      <p class="rebal-impact"><strong>資金影響：</strong>大幅砍出部分金融與高價IC設計，轉入緯穎、台塑化等AI與傳產巨頭，調整動作牽動數千億元規模之尾盤爆量與籌碼換手。</p>
+    </div>
+    <div class="rebal-card">
+      <div class="rebal-title">
+        <h3>元大台灣50 (0050)</h3>
+        <span class="tag">12月定期審核生效</span>
+      </div>
+      <div class="rebal-chips">
+        <div><strong class="chip-label-add">納入／新增：</strong>台塑 (1301)</div>
+        <div><strong class="chip-label-del">剔除／刪除：</strong>京元電子 (2449)</div>
+      </div>
+      <p class="rebal-holdings"><strong>目前主要成分股（2026/12/18 玩股網）：</strong>台積電 2330 59.65%、聯發科 2454 6.14%、鴻海 2317 3.12%、台達電 2308 2.33%、日月光投控 3711 2.01%、台光電 2383 1.26%、富邦金 2881 1.23%、聯電 2303 1.15%</p>
+      <p class="rebal-impact"><strong>資金影響：</strong>台塑重返臺灣50指數，激勵其股價在調整生效當日尾盤獲大單敲進翻紅，帶動整體市值型被動資金精準轉向。</p>
+    </div>
+  </div>
+</section>
+
+<section class="leaders-section">
+  <h2>🤖 台美機器人概念股 龍頭公司深度剖析</h2>
+  <div class="grid-2">
+    <div class="leader-group">
+      <h3 class="group-heading">🇹🇼 台灣龍頭供應鏈</h3>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>上銀 (2049)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">滾珠螺桿／線軌／諧波減速機</div>
+        <p class="leader-body">受惠美系人形機器人備戰量產與CES題材升溫，上銀股價強勢亮燈漲停，3天狂飆近27%，展現強勁的傳動元件出貨爆發力。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>需留意短線漲幅過大後的籌碼面過熱與追高回檔風險。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>大銀微系統 (4576)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">精密定位平台／驅動器</div>
+        <p class="leader-body">受機器人商轉行情點火，大銀微系統盤中攻上漲停，搭上美系客戶備戰量產的供應鏈題材。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>法人提醒機器人明後年全面普及速度仍具變數，需評估獲利與評價面合理性。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>所羅門 (2359)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">AI 3D 視覺感測與軟體</div>
+        <p class="leader-body">憑藉領先的AI 3D機器視覺技術再度攻獲漲停，逾1.4萬張排隊買不到，成為機器人族群領軍指標。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>本益比偏高，後續須觀察實際軟體出貨與營收認列進度。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>達明 (4585)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">協作機器人／輪式人形機器人</div>
+        <p class="leader-body">在特斯拉與各大廠推動機器人商業化趨勢下，達明聯袂鎖住漲停，協作機器人應用加速落地。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>全球自動化資本支出復甦節奏與同業競爭。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>鴻海 (2317)</strong>
+          <span class="badge badge-neutral">觀望</span>
+        </div>
+        <div class="leader-role">整機代工／系統整合與 AMR</div>
+        <p class="leader-body">近期攜手北榮推動AI化療自動化調劑送藥機器人，持續深化智慧醫療與場域應用，本次美實體清單中安全下莊。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>集團龐大業務對機器人營收貢獻之佔比與實際獲利轉換率。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>研華 (2395)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">工業邊緣 AI 與控制平台</div>
+        <p class="leader-body">強攻Edge AI與工業協作機器人控制平台，獲買盤青睞亮燈漲停並寫下歷史新高價。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>全球工業電腦庫存去化與邊緣運算需求持續性。</p>
+      </div>
+    </div>
+    <div class="leader-group">
+      <h3 class="group-heading">🇺🇸 美國龍頭指標</h3>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>NVIDIA (NVDA)</strong>
+          <span class="badge badge-neutral">觀望</span>
+        </div>
+        <div class="leader-role">機器人運算平台／Isaac GR00T</div>
+        <p class="leader-body">近期股價隨科技股反彈走揚，然面臨美方擬加強供應鏈下游審查及執行長相關外遇醜聞雜音，盤勢震盪。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>AI晶片出口管制與租賃商業模式之執行風險。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Tesla (TSLA)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">Optimus 人形機器人</div>
+        <p class="leader-body">Optimus人形機器人商業化進程加速，馬斯克點名機器人應用情境，持續帶動全球供應鏈熱度。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>量產時程是否如期達成及自動駕駛法規監管。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Intuitive Surgical (ISRG)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">手術機器人（達文西）</div>
+        <p class="leader-body">受惠AI在手術機器人領域的高複合成長率預期（至2032年達942億美元機會），華爾街維持強烈買進評等。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>醫療設備高估值與醫院資本支出預算變動。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Symbotic (SYM)</strong>
+          <span class="badge badge-neutral">震盪分歧</span>
+        </div>
+        <div class="leader-role">AI 倉儲自動化機器人</div>
+        <p class="leader-body">第四季營收達7.78億美元（年增26%），在手訂單達223億美元，獲DA Davidson維持買進評等，但今年以來股價仍面臨修正壓力。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>沃爾瑪等大型客戶擴張合約之營收認列時程。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Teradyne (TER)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">半導體測試＋協作／AMR</div>
+        <p class="leader-body">旗下機器人部門首度實現獲利，並與AI硬體測試業務產生協同效應，獲分析師上調盈餘預估與強烈買進評等。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>半導體測試設備景氣循環與自動化需求波動。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Rockwell Automation (ROK)</strong>
+          <span class="badge badge-neutral">觀望</span>
+        </div>
+        <div class="leader-role">工業自動化控制</div>
+        <p class="leader-body">預測獲利提升並受惠AI與機器人系統預測性維護需求增長，但仍受整體製造業資本支出放緩考驗。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>全球製造業自動化需求復甦速度。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="leaders-section cooling-theme">
+  <h2>❄️ 台美散熱／液冷股 龍頭公司深度剖析</h2>
+  <div class="grid-2">
+    <div class="leader-group">
+      <h3 class="group-heading">🇹🇼 台灣龍頭供應鏈</h3>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>奇鋐 (3017)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">散熱模組與水冷板龍頭</div>
+        <p class="leader-body">營收連5月刷新歷史紀錄，ASIC水冷與雙面水冷板專案放量，並砸5.2億元持續擴建越南廠，獲高盛與花旗看好目標價調升。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>海外擴產折舊與市場假冒詐騙投資澄清風波。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>雙鴻 (3324)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">液冷一條龍（冷板／CDU／快接頭）</div>
+        <p class="leader-body">12月全面量產ASIC散熱，液冷營收占比挑戰70%，備戰泰國三期廠房，花旗等外資喊買並上調目標價。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>水冷零組件降價競爭壓力與海外產能開出進度。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>健策 (3653)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">上游均熱片龍頭</div>
+        <p class="leader-body">11月營收暴增104%創歷史新高，股價飆破5,000元大關，市值超越部分傳統標的，AI晶片散熱三類客戶業務同步大增。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>高股價下籌碼波動與高本益比修正風險。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>台達電 (2308)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">AI 電源與液冷系統整合</div>
+        <p class="leader-body">受惠AI資料中心電源與散熱整合方案需求強勁，股價穩健走揚，為美系大廠點名之核心受惠夥伴。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>大型雲端服務商（CSP）資本支出調整風險。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>富世達 (6805)</strong>
+          <span class="badge badge-neutral">震盪分歧</span>
+        </div>
+        <div class="leader-role">液冷快接頭</div>
+        <p class="leader-body">儘管高盛看好其明年水冷擴產動能與太空水冷商機，但短期營收與庫存數據公布後出現較大震盪。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>快接頭產品良率與客戶驗證出貨節奏。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>建準 (2421)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">散熱風扇／液冷零組件</div>
+        <p class="leader-body">同步受惠AI伺服器風扇與混合散熱需求走強，盤面買盤積極卡位。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>氣冷轉水冷滲透率對傳統風扇毛利之結構性影響。</p>
+      </div>
+    </div>
+    <div class="leader-group">
+      <h3 class="group-heading">🇺🇸 美國龍頭指標</h3>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Vertiv (VRT)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">CDU 與資料中心整體冷卻方案</div>
+        <p class="leader-body">訂單翻倍成長且調升2026年財測指引，新增King Environmental Services深化MegaMod HDX水冷優勢，股價隨AI基建反彈。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>分析師近期微幅下修合理估值以反映最新成本結構。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Eaton (ETN)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">電源管理＋跨液冷</div>
+        <p class="leader-body">受惠Anthropic等AI巨頭融資購置輝達晶片消息激勵，電源與資料中心基礎設施股價走揚約5%。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>電網基礎設施建置進度與供應鏈交期。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>nVent Electric (NVT)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">液冷機櫃、歧管與 CDU</div>
+        <p class="leader-body">於SC26展出CX121冷卻分發單元（CDU）與智慧PDU，並宣布調高2027年第一季股息，持續擴大液冷產能。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>AI基建成本上揚對客戶採購意願之影響。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Modine (MOD)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">大型冷水機組與資料中心冷卻</div>
+        <p class="leader-body">因傳出三星電子洽談以約15億美元收購其資料中心冷卻業務（Modexus），加上單季銷售額突破10億美元，股價飆漲。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>併購案最終審查與整合變數。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Trane Technologies (TT)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">商用冷卻與液冷</div>
+        <p class="leader-body">完成收購Cancoil Thermal Corporation，強化永續資料中心設計與HVAC散熱供應鏈版圖。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>大型冷水機組市場競爭加劇。</p>
+      </div>
+      <div class="leader-card">
+        <div class="leader-top">
+          <strong>Johnson Controls (JCI)</strong>
+          <span class="badge badge-bull">偏多</span>
+        </div>
+        <div class="leader-role">HVAC、冷水機組與 CDU</div>
+        <p class="leader-body">宣布高達90億美元的股票回購計畫，受惠資料中心熱管理與建築自動化需求，營運基本面強勁。</p>
+        <p class="leader-risk"><strong>關鍵追蹤／風險：</strong>總體經濟放緩對非核心商用建築 HVAC 需求的拖累。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="compare-panel">
+  <h2>🌐 國際 vs. 台灣新聞交叉對比</h2>
+  <div class="grid-2">
+    <div class="dark-box">
+      <h3>國際焦點與宏觀定價</h3>
+      <p>國際媒體聚焦於美聯儲利率路徑、PCE通膨指標、日本央行升息至31年高點，以及AI巨頭（如三星併購Modine、Anthropic融資潮）的資本支出與實體AI商業化進程。</p>
+    </div>
+    <div class="dark-box">
+      <h3>台灣焦點與在地反應</h3>
+      <p>台灣市場則高度關注台股自高點回檔後的作帳行情、破兆元成交量、006208分割案、各大高股息ETF（00919、00713、0056）大規模換股潮，以及美國商務部將10家台企列入實體清單的衝擊。</p>
+    </div>
+  </div>
+  <div class="synthesis-box">
+    <ul>
+      <li><strong>共振方向：</strong>台美兩地皆高度聚焦AI基礎設施（散熱液冷、機器人商轉）的實質訂單落地，並隨美股止穩反彈帶動台股作帳契機。</li>
+      <li><strong>資訊落差與風險：</strong>國際資金對AI融資結構與美國出口管制升級的法規風險保持警惕，而台灣投資人則較易受被動式ETF換股潮與個股短線題材（如機器人飆漲）情緒面牽引。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sector-brief">
+  <h2>🧭 其他個股族群快覽（簡述）</h2>
+  <div class="sector-grid">
+    <div class="mini-card"><h4>半導體</h4><p>美光財測未完全滿足期待致股價重挫，台積電穩盤，環球晶私募引進美光策略合作。</p></div>
+    <div class="mini-card"><h4>AI 伺服器／軟體</h4><p>輝達研擬海外雲端晶片「只租不賣」新模式，緯創、緯穎隨ETF換股與美股反彈走勢分歧。</p></div>
+    <div class="mini-card"><h4>航運族群</h4><p>長榮、陽明等航運股在多檔高股息ETF換股名單中備受青睞，成交量與資金點火明顯。</p></div>
+    <div class="mini-card"><h4>金融／傳產與其他</h4><p>央行重啟升息半碼並鬆綁房貸管制，外資大舉敲進中信金、華南金等大型金控；台塑重返0050。</p></div>
+  </div>
+</section>
+
+<h2 class="section-title">📰 關鍵新聞佐證與主軸連動拆解</h2>
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-intl">國際新聞</span>
+    <span class="tag">Yahoo Finance｜機器人概念</span>
+  </div>
+  <h3>Teradyne 機器人部門首度獲利，成 AI 硬體測試外溢新訊號</h3>
+  <p class="fact">重點摘要：Teradyne 宣布其機器人部門首度實現獲利，並與其 AI 晶片及晶圓到資料中心的測試業務產生強大協同效應，獲分析師上調盈餘預估。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>直接激勵美股機器人主題 ETF（如 BOTZ）及全球自動化設備供應鏈信心。</p>
+  <a class="read-more" href="https://finance.yahoo.com/technology/ai/articles/why-teradyne-ter-robotics-profitability-111641138.html?.tsrc=rss" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-tw">台灣新聞</span>
+    <span class="tag">中央社｜ETF 分割案</span>
+  </div>
+  <h3>富邦台50（006208）通過 1 拆 6 分割案，每張價格降至 3.3 萬元</h3>
+  <p class="fact">重點摘要：富邦投信旗下 006208 召開受益人會議正式通過分割案，採 1 拆 6，每張價格由約 20.2 萬元降至約 3.37 萬元，預計 2027 年 2 月完成轉換。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>大幅降低小資族投資市值型 ETF 門檻，對 0050 形成強烈內造競爭與普惠金融推力。</p>
+  <a class="read-more" href="https://www.cna.com.tw/news/afe/202612180293.aspx" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-tw">台灣新聞</span>
+    <span class="tag">中央社／經濟日報｜ETF 換股潮</span>
+  </div>
+  <h3>富時台灣指數與各大高股息 ETF 年底換股生效，牽動兆元資金大洗牌</h3>
+  <p class="fact">重點摘要：00919、00713、0056 與 0050 等迎來大規模定期審核換股，台塑重返 0050，00919 進行 8 進 8 出，引爆尾盤成交量暴增。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>牽動台股數百萬受益人權益，資金自傳統金控與部分漲多個股轉向記憶體、緯穎、台塑化等新面孔。</p>
+  <a class="read-more" href="https://www.cna.com.tw/news/afe/202612180287.aspx" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-tw">台灣新聞</span>
+    <span class="tag">Yahoo股市｜機器人供應鏈</span>
+  </div>
+  <h3>特斯拉人形機器人備戰量產，上銀、所羅門、盟立等群起亮燈漲停</h3>
+  <p class="fact">重點摘要：受美系人形機器人即將量產與CES題材升溫激勵，台股機器人概念股全面噴發，上銀、所羅門、直得、盟立等超過十檔個股攻上漲停。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>直接引爆台股機器人供應鏈（傳動軸、視覺軟體、整機系統）的商轉行情與資金聚焦。</p>
+  <a class="read-more" href="https://tw.stock.yahoo.com/news/%E7%89%B9%E6%96%AF%E6%8B%89%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%95%86%E6%A5%AD%E5%8C%96%E5%9C%A8%E5%8D%B3-%所羅門再攻漲停-逾1.4萬張排隊買不到直得-達明等18檔全面亮燈-024500123.html" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-tw">台灣新聞</span>
+    <span class="tag">經濟日報／聚財網｜散熱液冷龍頭</span>
+  </div>
+  <h3>AI 伺服器液冷需求噴發，奇鋐、雙鴻營收創高並積極擴產</h3>
+  <p class="fact">重點摘要：散熱三雄奇鋐、雙鴻、健策受惠ASIC與GPU雙引擎全開，奇鋐營收連5月創新高並砸5.2億擴建越南廠，雙鴻12月量產ASIC散熱水冷。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>強化散熱液冷供應鏈基本面護城河，推升法人對其目標價調升預期。</p>
+  <a class="read-more" href="https://money.udn.com/money/story/5612/9950775" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-intl">國際新聞</span>
+    <span class="tag">Reuters 路透｜散熱併購</span>
+  </div>
+  <h3>三星電子洽談收購美國資料中心冷卻大廠 Modine，帶動族群飆漲</h3>
+  <p class="fact">重點摘要：路透報導三星電子正進行先進談話，擬以約15億美元現金收購美國資料中心冷卻與氣候控制公司 Modine（Modexus），激勵股價狂飆35%。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>確立全球資料中心液冷與氣候控制資產的戰略價值，推升美、台兩地散熱液冷類股評價。</p>
+  <a class="read-more" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVI4YzdVYkJxMWQ1b1o5UU9VUmJPLXhZa2hOamRLMGNMNVZLdWJ1VndxeC0zd0t4QkttQ24zV2lGUUxGZHV3TWFkZ1JYekplMlBQV3BzMDV4c3FCV1g1UzJXY2FhandUZjNpa1NqMmhSVzFJeW1NVkZhWHVsb2hOSUJRSzRUeXJlRDR0d0ZuSXoxOTFGUTc1bTRqdzBMbTRoeXBfaFpjSmpwU1RLTklhZVJfWE9XVVBVVTA4?oc=5" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-intl">國際新聞</span>
+    <span class="tag">Yahoo Finance｜散熱與基建</span>
+  </div>
+  <h3>Vertiv 訂單翻倍與高導引支撐，nVent 於 SC26 展出最新液冷 CDU</h3>
+  <p class="fact">重點摘要：Vertiv 憑藉翻倍訂單與調升的2026年展望深耕AI冷卻，nVent 則在SC26推出CX121水冷分發單元（CDU），迎合高密度AI機架需求。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>印證全球CSP資本支出持續向液冷架構傾斜，帶動台廠供應鏈出貨動能。</p>
+  <a class="read-more" href="https://finance.yahoo.com/technology/ai/articles/nvent-electric-nvt-brings-ai-171331695.html?.tsrc=rss" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-tw">台灣新聞</span>
+    <span class="tag">Yahoo奇摩股市｜地緣政經</span>
+  </div>
+  <h3>美國商務部擴大出口管制，列名 47 個實體清單含 10 家台企</h3>
+  <p class="fact">重點摘要：美商務部工業暨安全局（BIS）宣布將47個實體列入實體清單，包含8家台灣企業與2名個人及2家加註註腳4企業，防堵先進半導體與AI伺服器轉供。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>引發市場對特定涉案供應鏈與科技主題ETF短線合規審查與情緒面壓抑的關注。</p>
+  <a class="read-more" href="https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%9C%80%E6%96%B0%E9%BB%91%E5%90%8D%E5%96%AE10%E5%AE%B6%E5%8F%B0%E4%BC%81%E5%87%BA%E7%88%90-%E5%8F%B0%E7%A9%8D%E9%B%BB-%E9%B4%BB%E6%B5%B7%E5%AE%89%E5%85%A8%E4%B8%8B%E8%8E%8A-%E6%99%BA%E9%82%A6%E8%BA%BA%E8%91%97%E4%B9%9F%E4%B8%AD%E6%A7%8D-%E5%85%A7%E8%A1%8C%E6%80%A5%E5%96%8A-015458637.html" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-intl">國際新聞</span>
+    <span class="tag">Yahoo Finance｜美股總經</span>
+  </div>
+  <h3>AI 前景疑慮緩解，美股四大指數連續 3 天強勁反彈走揚</h3>
+  <p class="fact">重點摘要：市場對AI投資熱潮的擔憂減輕，加上科技大廠投資消息激勵，道瓊工業指數大漲逾600點，那斯達克指數上揚1.92%，費半指數同步收紅。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>推升美股大型核心ETF（VOO、SPY、QQQ）與全球風險性資產的年底反彈氣勢。</p>
+  <a class="read-more" href="https://www.cna.com.tw/news/afe/202612190009.aspx" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<article class="card">
+  <div class="card-top">
+    <span class="badge-region badge-tw">台灣新聞</span>
+    <span class="tag">MoneyDJ理財網｜宏觀金融</span>
+  </div>
+  <h3>台灣央行終結十凍重啟升息半碼，同步鬆綁房貸第二戶信用管制</h3>
+  <p class="fact">重點摘要：央行決議升息半碼將重貼現率調升至2.125%，並取消自然人第二戶房貸成數上限，高價住宅門檻調高，引導市場回歸基本面。</p>
+  <p class="etf-link"><strong>主軸連動影響：</strong>有助於台幣放款占比較高的官股行庫淨利息收入提升，並對金融股與營建股評價帶來結構性影響。</p>
+  <a class="read-more" href="https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=05e237ee-bf6e-40ca-b9c6-ee5f971f8df5" target="_blank" rel="noopener">查看原文 →</a>
+</article>
+
+<section class="market-overview">
+  <div class="market-head">
+    <h2>🧭 整體市場狀況總結與後續觀察</h2>
+    <span class="badge badge-bull">偏多</span>
+  </div>
+  <p class="market-lead">台美股市歷經先前劇烈震盪與籌碼清理後，在美股連日反彈、AI投資疑慮緩解及台灣年底作帳與ETF換股潮點火下止穩回升。儘管美國通膨指標與聯準會鷹派動向仍為宏觀變數，但實體AI應用（機器人商轉與資料中心液冷滲透）展現強勁成長動能，支撐盤面多頭結構延續至年底封關。</p>
+  <div class="grid-3">
+    <div class="market-col col-bull">
+      <h3>順風支撐因素</h3>
+      <ul>
+        <li>美股科技巨頭AI資本支出與合作案頻傳，消弭市場先前對回報率的過度恐慌。</li>
+        <li>台股投信與集團年底作帳行情啟動，成交量重返兆元水準，造就強勢反彈契機。</li>
+        <li>機器人與散熱液冷龍頭財報與擴產動能明確，實質訂單支撐族群評價。</li>
+      </ul>
+    </div>
+    <div class="market-col col-bear">
+      <h3>逆風與關鍵風險</h3>
+      <ul>
+        <li>美國商務部擴大出口管制實體清單，增添部分台廠供應鏈的合規審查與地緣政治變數。</li>
+        <li>機器人概念股短線漲幅過大，部分個股本益比偏高，慎防追高後的回檔與籌碼鬆動風險。</li>
+        <li>美國即將公布PCE通膨數據與聯準會後續利率決策，可能牽動債券殖利率與匯率波動。</li>
+      </ul>
+    </div>
+    <div class="market-col col-watch">
+      <h3>後續觀察指標</h3>
+      <ul>
+        <li>12月下旬美國PCE個人消費支出物價指數與通膨數據表現。</li>
+        <li>台灣各大高股息與市值型ETF換股潮過渡期間的尾盤成交量與法人資金流向。</li>
+        <li>美系雲端服務商（CSP）對下一代AI硬體與液冷設施的實際下單與擴產節奏。</li>
+      </ul>
+    </div>
+  </div>
+  <p class="disclaimer">本簡報由程式彙整公開新聞並由 AI 輔助生成，內容僅供市場研究參考，不構成任何投資買賣建議。</p>
+</section>
+    </main>
+  </div>
+</body>
+</html>
